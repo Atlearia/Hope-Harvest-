@@ -1,0 +1,15 @@
+# Only runtime files enter the Docker build context.
+**
+!Dockerfile
+!backend/
+!backend/__init__.py
+!backend/domain.py
+!backend/scanner.py
+!backend/server.py
+!backend/overrides.py
+!backend/requirements.txt
+!backend/requirements-gpu.txt
+!backend/fixtures/
+!backend/fixtures/dairy-discounts.json
+!scripts/
+!scripts/start.sh
